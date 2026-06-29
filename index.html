@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Based Phishing Detection System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="student-info">
+        <div class="info-container">
+            <h2>Project Developer Details</h2>
+            <p><strong>Name:</strong> Panchal Vanshika Mahendrabhai</p>
+            <p><strong>Enrollment Number:</strong> 246170307129</p>
+            <p><strong>College:</strong> Government Polytechnic Ahmedabad</p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="detector-section">
+            <h1>AI Phishing Website Detector</h1>
+            <p class="subtitle">Enter a URL below to analyze it using our AI detection simulation model.</p>
+            
+            <div class="input-group">
+                <input type="text" id="urlInput" placeholder="Enter website URL (e.g., http://secure-login-bank.com)">
+                <button id="analyzeBtn" onclick="analyzeURL()">Analyze URL</button>
+            </div>
+<div id="loadingSpinner" class="spinner hidden">
+    <div class="cyber-pulse"></div>
+    <p>AI Model analyzing URL parameters...</p>
+</div>
+            <div id="resultBox" class="result-box hidden">
+                <h3>Analysis Result:</h3>
+                <p id="resultText"></p>
+                <div id="riskScoreContainer">
+                    <span>Risk Score: </span>
+                    <span id="riskScore">0%</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>How it works?</h2>
+            <p>Our system analyzes specific features of the URL such as suspicious domain names, lack of HTTPS, excessive subdomains, and misleading keywords to detect potential phishing attempts.</p>
+        </section>
+        <section class="history-section">
+    <h2><span class="icon">📊</span> Recent Scans Log</h2>
+    <div class="table-responsive">
+        <table id="historyTable">
+            <thead>
+                <tr>
+                    <th>URL</th>
+                    <th>Risk Score</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="historyBody">
+                </tbody>
+        </table>
+    </div>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

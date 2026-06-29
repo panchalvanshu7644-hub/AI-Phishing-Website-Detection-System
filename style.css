@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Niche di gayi line se website ka background image set hoga */
+    background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Isse image scroll karne par freeze rahegi */
+    color: #e2e8f0;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Student Info Header Styling */
+.student-info {
+    background: rgba(30, 41, 59, 0.7); /* Translucent (Glass effect) */
+    backdrop-filter: blur(10px); /* Background blur karne ke liye */
+    border-bottom: 3px solid #06b6d4;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.info-container h2 {
+    color: #06b6d4;
+    margin-bottom: 12px;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-container p {
+    margin: 6px 0;
+    font-size: 1.05rem;
+    color: #cbd5e1;
+}
+
+.info-container strong {
+    color: #22d3ee;
+}
+
+/* Main Container */
+.main-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Glassmorphism Effect for Sections */
+.detector-section {
+    background: rgba(30, 41, 59, 0.75);
+    backdrop-filter: blur(8px);
+    padding: 40px 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.detector-section h1 {
+    color: #fff;
+    margin-bottom: 12px;
+    font-size: 2rem;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+}
+
+/* Input & Button Styling */
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+#urlInput {
+    flex: 1;
+    padding: 14px 18px;
+    border-radius: 8px;
+    border: 2px solid #475569;
+    background-color: rgba(15, 23, 42, 0.6);
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+#urlInput:focus {
+    outline: none;
+    border-color: #06b6d4;
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+}
+
+#analyzeBtn {
+    padding: 14px 30px;
+    background-color: #06b6d4;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#analyzeBtn:hover {
+    background-color: #22d3ee;
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Result Box */
+.result-box {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    backdrop-filter: blur(5px);
+}
+
+.hidden {
+    display: none;
+}
+
+.safe {
+    background-color: rgba(34, 197, 94, 0.15);
+    border: 2px solid #22c55e;
+    color: #4ade80;
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+}
+
+.phishing {
+    background-color: rgba(239, 68, 68, 0.15);
+    border: 2px solid #ef4444;
+    color: #f87171;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+}
+
+/* Info Section */
+.info-section {
+    background: rgba(30, 41, 59, 0.75);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+}
+
+.info-section h2 {
+    color: #06b6d4;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+}
+/* --- NEW ANIMATIONS & FEATURES --- */
+
+/* Smooth Input Focus Glow */
+#urlInput:focus {
+    outline: none;
+    border-color: #06b6d4;
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.6);
+    transform: scale(1.01);
+}
+
+/* Cyber Pulse Loading Spinner */
+.spinner {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.cyber-pulse {
+    width: 40px;
+    height: 40px;
+    background: #06b6d4;
+    border-radius: 50%;
+    animation: pulseGlow 1.2s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+    0% {
+        transform: scale(0.8);
+        box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.7);
+    }
+    70% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 15px rgba(6, 182, 212, 0);
+    }
+    100% {
+        transform: scale(0.8);
+        box-shadow: 0 0 0 0 rgba(6, 182, 212, 0);
+    }
+}
+
+/* History Section Styling */
+.history-section {
+    background: rgba(30, 41, 59, 0.75);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+    margin-top: 30px;
+}
+
+.history-section h2 {
+    color: #06b6d4;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+    color: #22d3ee;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+tr {
+    animation: fadeInRow 0.5s ease-in-out;
+}
+
+@keyframes fadeInRow {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.badge-safe { background: rgba(34, 197, 94, 0.2); color: #4ade80; border: 1px solid #22c55e; }
+.badge-phishing { background: rgba(239, 68, 68, 0.2); color: #f87171; border: 1px solid #ef4444; }
